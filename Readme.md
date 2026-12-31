@@ -1,8 +1,8 @@
 # L10n Translator for TYPO3—Edit Translated Labels in the Backend
 
 L10n Translator manages the label files in the `var/labels` folder of a TYPO3
-installation. Editors translate or change any label of any extension in a
-backend module, and CLI commands keep the files complete and clean when
+installation. Editors translate or change the labels of all configured files in
+a backend module, and CLI commands keep the files complete and clean when
 extensions add or remove labels.
 
 ## Compatibility
@@ -26,8 +26,11 @@ alongside all languages you want to support in the extension configuration
 * Create missing files in the `var/labels` folder (CLI)
 * Create missing labels in files in the `var/labels` folder (CLI)
 * Remove obsolete labels in the `var/labels` folder (CLI)
-* Proof integrity of language files in the `var/labels` folder (CLI)
+* Check the integrity of language files in the `var/labels` folder (CLI)
 * Edit existing labels in a custom backend module (BE)
+
+Updating the language packs in TYPO3 replaces the files in `var/labels` for every extension that
+has a language pack, including your changes.
 
 L10n Translator changes labels for the whole installation. To change frontend labels per site
 and language, right on the page, see
