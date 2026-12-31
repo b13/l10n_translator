@@ -60,6 +60,12 @@
 			<trans-unit id="targetNotAddedYet">
 				<source>No translation given yet</source>
 			</trans-unit>
+			<trans-unit id="siteLabelsHint.text">
+				<source>Want editors to change labels per site, right on the page?</source>
+			</trans-unit>
+			<trans-unit id="siteLabelsHint.link">
+				<source>Take a look at Site Labels, our licensed product.</source>
+			</trans-unit>
 		</body>
 	</file>
 </xliff>
