@@ -1,10 +1,10 @@
 {
 	"name": "b13/l10n-translator",
 	"type": "typo3-cms-extension",
-	"description": "Translate l10n files (label files) in a TYPO3 backend module. Maintain l10n folder with CLI tasks.",
+	"description": "Translate and change labels of TYPO3 extensions in a backend module, and keep the files in var/labels complete with CLI commands.",
 	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=l10n-translator",
 	"support": {
-		"docs": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=l10n-translator",
+		"docs": "https://github.com/b13/l10n_translator#readme",
 		"source": "https://github.com/b13/l10n_translator",
 		"issues": "https://github.com/b13/l10n_translator/issues"
 	},
@@ -16,6 +16,10 @@
 		{
 			"name": "Daniel Goerz",
 			"role": "Developer"
+		},
+		{
+			"name": "Michael Giek",
+			"role": "Developer"
 		}
 	],
 	"license": ["GPL-2.0-or-later"],
@@ -25,7 +29,8 @@
 	},
 	"extra": {
 		"typo3/cms": {
-			"extension-key": "l10n_translator"
+			"extension-key": "l10n_translator",
+			"version": "6.0.0"
 		}
 	},
 	"autoload": {
