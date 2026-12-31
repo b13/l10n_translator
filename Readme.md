@@ -29,6 +29,11 @@ alongside all languages you want to support in the extension configuration
 * Proof integrity of language files in the `var/labels` folder (CLI)
 * Edit existing labels in a custom backend module (BE)
 
+L10n Translator changes labels for the whole installation. To change frontend labels per site
+and language, right on the page, see
+[Site Labels](https://b13.com/products/site-labels-for-typo3?utm_source=readme&utm_medium=referral&utm_campaign=l10n-translator),
+our commercial extension for TYPO3 v14.
+
 ## CLI Examples
 
 Create all missing files in `var/labels/de`. This will create copies of all configured files that are not there yet.
